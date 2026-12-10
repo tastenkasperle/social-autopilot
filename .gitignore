@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Environment & Secrets (WICHTIG!)
+.env
+*.pickle
+*_cookies.json
+cookies.json
+client_secret*.json
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+*.png
+*.jpg
+*.mp4
+output/
